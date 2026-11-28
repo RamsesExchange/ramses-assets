@@ -327,6 +327,12 @@
         "name": "Numpay",
         "symbol": "NUM",
         "decimals": 18
+      },
+      {
+        "address": "0x49c08C6Bb912f512A467a2973FB93Cb2c91436dE",
+        "name": "Iceberg",
+        "symbol": "ICE",
+        "decimals": 18
       }
     ]
   ],
