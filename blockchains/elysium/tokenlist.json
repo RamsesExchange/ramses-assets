@@ -333,6 +333,12 @@
         "name": "Iceberg",
         "symbol": "ICE",
         "decimals": 18
+      },
+      {
+        "address": "0x9EB09E63EBd711db46026697D10D9BCcF35Ad023",
+        "name": "Pegisium (3,3)",
+        "symbol": "PEG",
+        "decimals": 18
       }
     ]
   ],
