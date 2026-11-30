@@ -339,6 +339,12 @@
         "name": "Pegisium (3,3)",
         "symbol": "PEG",
         "decimals": 18
+      },
+      {
+        "address": "0x6d1523348ad84210eE51d08676618fF5DD2B2819",
+        "name": "unseen",
+        "symbol": "UNSEEN",
+        "decimals": 18
       }
     ]
   ],
