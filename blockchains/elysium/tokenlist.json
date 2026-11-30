@@ -357,6 +357,12 @@
         "name": "Infinite Montra Glitch",
         "symbol": "IMG",
         "decimals": 18
+      },
+      {
+        "address": "0x21436b58f67724025A53c396f796DCd50C6D4f44",
+        "name": "Ported",
+        "symbol": "PORTED",
+        "decimals": 18
       }
     ]
   ],
