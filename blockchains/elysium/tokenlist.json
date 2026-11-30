@@ -345,6 +345,12 @@
         "name": "unseen",
         "symbol": "UNSEEN",
         "decimals": 18
+      },
+      {
+        "address": "0x0bac12A9e7ff67ab697b14c546A54E2F8624272B",
+        "name": "Athena",
+        "symbol": "ATH",
+        "decimals": 18
       }
     ]
   ],
