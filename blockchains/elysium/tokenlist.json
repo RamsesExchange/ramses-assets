@@ -351,6 +351,12 @@
         "name": "Athena",
         "symbol": "ATH",
         "decimals": 18
+      },
+      {
+        "address": "0x50406a751c7daF490b38E4cA118243C2e3b6FaFc",
+        "name": "Infinite Montra Glitch",
+        "symbol": "IMG",
+        "decimals": 18
       }
     ]
   ],
