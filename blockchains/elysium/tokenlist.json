@@ -399,6 +399,12 @@
         "name": "Cloak",
         "symbol": "CLOAK",
         "decimals": 18
+      },
+      {
+        "address": "0xec3DE36c2052E65bC93BB37E2Cdd5174A67a6998",
+        "name": "Eden",
+        "symbol": "EDEN",
+        "decimals": 18
       }
     ]
   ],
