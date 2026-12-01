@@ -387,6 +387,12 @@
         "name": "Obol Strategy",
         "symbol": "OSTR",
         "decimals": 18
+      },
+      {
+        "address": "0x5D00a39CE3855eCc6257149c02A5e46c0d7765bD",
+        "name": "ELSIE",
+        "symbol": "ELSIE",
+        "decimals": 18
       }
     ]
   ],
