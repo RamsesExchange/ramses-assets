@@ -363,6 +363,12 @@
         "name": "Ported",
         "symbol": "PORTED",
         "decimals": 18
+      },
+      {
+        "address": "0xbb5629257e6A28Fe3dbd8f9eB032129FE238d7b6",
+        "name": "LONGCAT",
+        "symbol": "LONGCAT",
+        "decimals": 18
       }
     ]
   ],
