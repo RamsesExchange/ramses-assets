@@ -381,6 +381,12 @@
         "name": "Copybara",
         "symbol": "BARA",
         "decimals": 18
+      },
+      {
+        "address": "0xAA8731b410D17a3C5dB513E359196589849E07E2",
+        "name": "Obol Strategy",
+        "symbol": "OSTR",
+        "decimals": 18
       }
     ]
   ],
