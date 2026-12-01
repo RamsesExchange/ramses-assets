@@ -369,6 +369,12 @@
         "name": "LONGCAT",
         "symbol": "LONGCAT",
         "decimals": 18
+      },
+      {
+        "address": "0xb2A20591C475346a320694A89B590C118DEEf323",
+        "name": "FADE",
+        "symbol": "FADE",
+        "decimals": 18
       }
     ]
   ],
