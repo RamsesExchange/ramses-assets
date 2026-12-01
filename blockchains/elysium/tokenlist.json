@@ -375,6 +375,12 @@
         "name": "FADE",
         "symbol": "FADE",
         "decimals": 18
+      },
+      {
+        "address": "0xFed5ad1655D6b214B1b99dfC3Ff5edF61a03bf51",
+        "name": "Copybara",
+        "symbol": "BARA",
+        "decimals": 18
       }
     ]
   ],
