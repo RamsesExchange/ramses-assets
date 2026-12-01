@@ -393,6 +393,12 @@
         "name": "ELSIE",
         "symbol": "ELSIE",
         "decimals": 18
+      },
+      {
+        "address": "0x5Ded55d1B995088658fd9Cd7C4df7d7005a8d877",
+        "name": "Cloak",
+        "symbol": "CLOAK",
+        "decimals": 18
       }
     ]
   ],
