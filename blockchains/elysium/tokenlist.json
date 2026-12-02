@@ -405,6 +405,12 @@
         "name": "Eden",
         "symbol": "EDEN",
         "decimals": 18
+      },
+      {
+        "address": "0x5A614150bdB6eE403b3F002cbCd3621a7240AdC4",
+        "name": "burncoin",
+        "symbol": "burn",
+        "decimals": 18
       }
     ]
   ],
