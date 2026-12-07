@@ -417,6 +417,12 @@
         "name": "Unit Bitcoin",
         "symbol": "UBTC",
         "decimals": 8
+      },
+      {
+        "address": "0xADaab8e4C0048D230Dd67C9db920f23c7BF8EB43",
+        "name": "Isobath",
+        "symbol": "ISOB",
+        "decimals": 18
       }
     ]
   ],
