@@ -411,6 +411,12 @@
         "name": "burncoin",
         "symbol": "burn",
         "decimals": 18
+      },
+      {
+        "address": "0xE9C29585EAe4B9a55b02a9605AEa892B40d972E8",
+        "name": "Unit Bitcoin",
+        "symbol": "UBTC",
+        "decimals": 8
       }
     ]
   ],
