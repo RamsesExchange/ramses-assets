@@ -107,12 +107,6 @@
         "decimals": 18
       },
       {
-        "address": "0x69E58778c986a036cdF7EE93A18e173BFd47B10B",
-        "name": "Blob",
-        "symbol": "BLOB",
-        "decimals": 18
-      },
-      {
         "address": "0xa3C1d6a8648dF3978A38ce1478fbC284c75D95D7",
         "name": "Boxa",
         "symbol": "BOXA",
