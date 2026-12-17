@@ -3093,6 +3093,12 @@
         "name": "Ramcoin",
         "symbol": "RAM",
         "decimals": 18
+      },
+      {
+        "address": "0xA25B2aB5E74227445177479216626cCfFc42019A",
+        "name": "Peanut the Squirrel",
+        "symbol": "Pnut",
+        "decimals": 18
       }
     ]
   ],
