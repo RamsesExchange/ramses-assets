@@ -477,6 +477,12 @@
         "name": "PaperStrategy",
         "symbol": "PSTR",
         "decimals": 18
+      },
+      {
+        "address": "0xa3882D42ed12B57C10C85E8Ec8fEBD0774600000",
+        "name": "ALT",
+        "symbol": "ALT",
+        "decimals": 18
       }
     ]
   ],
