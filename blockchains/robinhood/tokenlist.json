@@ -3099,6 +3099,12 @@
         "name": "Peanut the Squirrel",
         "symbol": "Pnut",
         "decimals": 18
+      },
+      {
+        "address": "0xb1D3ea3466D3b0598d2f7A308840965A3b771e18",
+        "name": "Calypso",
+        "symbol": "CALYPSO",
+        "decimals": 18
       }
     ]
   ],
