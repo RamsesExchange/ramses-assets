@@ -3105,6 +3105,12 @@
         "name": "Calypso",
         "symbol": "CALYPSO",
         "decimals": 18
+      },
+      {
+        "address": "0x9FaE5C14252275BEA63CB5bCaAc9793cd87C1E18",
+        "name": "CLAWDE",
+        "symbol": "CLAWDE",
+        "decimals": 18
       }
     ]
   ],
