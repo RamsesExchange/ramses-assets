@@ -423,6 +423,12 @@
         "name": "Hermes",
         "symbol": "HERMES",
         "decimals": 18
+      },
+      {
+        "address": "0x24753E9e8E4448a84985F2400E55dD0d64153B86",
+        "name": "CATBAL",
+        "symbol": "CATBAL",
+        "decimals": 18
       }
     ]
   ],
