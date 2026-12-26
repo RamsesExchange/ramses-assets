@@ -429,6 +429,12 @@
         "name": "CATBAL",
         "symbol": "CATBAL",
         "decimals": 18
+      },
+      {
+        "address": "0x5946E6c5c981b5f73FC15C2EA470c028725E6c4b",
+        "name": "Riptide",
+        "symbol": "TIDE",
+        "decimals": 18
       }
     ]
   ],
