@@ -435,6 +435,12 @@
         "name": "Riptide",
         "symbol": "TIDE",
         "decimals": 18
+      },
+      {
+        "address": "0xBf9bbdcCA34FF3EdF640ced2d78Cc1B02b2382a9",
+        "name": "Equator",
+        "symbol": "EQTR",
+        "decimals": 18
       }
     ]
   ],
