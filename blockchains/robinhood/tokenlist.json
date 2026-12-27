@@ -3123,6 +3123,12 @@
         "name": "OffRouter",
         "symbol": "OFFROUTER",
         "decimals": 18
+      },
+      {
+        "address": "0x0339f5459FC690aC85F1782e15782A151b4A9E1b",
+        "name": "Robinhood Wallet",
+        "symbol": "WALLET",
+        "decimals": 18
       }
     ]
   ],
