@@ -3135,6 +3135,12 @@
         "name": "Vanish",
         "symbol": "VANISH",
         "decimals": 18
+      },
+      {
+        "address": "0x4db7374E966097be94C6680d49156D580F097Bbf",
+        "name": "Ribbita",
+        "symbol": "TIBBIR",
+        "decimals": 18
       }
     ]
   ],
