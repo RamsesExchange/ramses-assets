@@ -3117,6 +3117,12 @@
         "name": "HeyAnon",
         "symbol": "Anon",
         "decimals": 18
+      },
+      {
+        "address": "0x47b537f7c2c2183967fE5ba883291B8ADA490dB6",
+        "name": "OffRouter",
+        "symbol": "OFFROUTER",
+        "decimals": 18
       }
     ]
   ],
