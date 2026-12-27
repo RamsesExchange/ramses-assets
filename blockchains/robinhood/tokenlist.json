@@ -3129,6 +3129,12 @@
         "name": "Robinhood Wallet",
         "symbol": "WALLET",
         "decimals": 18
+      },
+      {
+        "address": "0xEe6399f4796B2eDf8E930F77d4e1c7fC34Ff5840",
+        "name": "Vanish",
+        "symbol": "VANISH",
+        "decimals": 18
       }
     ]
   ],
