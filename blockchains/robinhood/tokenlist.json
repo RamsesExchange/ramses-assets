@@ -3141,6 +3141,12 @@
         "name": "Ribbita",
         "symbol": "TIBBIR",
         "decimals": 18
+      },
+      {
+        "address": "0x30de7AE4c9578D110a97367EDe9F7765Cdce06ea",
+        "name": "Pangea",
+        "symbol": "PANGEA",
+        "decimals": 9
       }
     ]
   ],
