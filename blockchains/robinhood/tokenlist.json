@@ -3147,6 +3147,72 @@
         "name": "Pangea",
         "symbol": "PANGEA",
         "decimals": 9
+      },
+      {
+        "address": "0x677406e6d47a78Dd9416Cad79D93f8551282e5f6",
+        "name": "Chipotle \u2022 Robinhood Token",
+        "symbol": "CMG",
+        "decimals": 18
+      },
+      {
+        "address": "0x9cEEd531991D5C04c69A2497056c4b3e984Bca4d",
+        "name": "DoorDash \u2022 Robinhood Token",
+        "symbol": "DASH",
+        "decimals": 18
+      },
+      {
+        "address": "0x0ef754390Ff70Ee1F2326B3be86f3E51BD0e425c",
+        "name": "DraftKings \u2022 Robinhood Token",
+        "symbol": "DKNG",
+        "decimals": 18
+      },
+      {
+        "address": "0x999129F011665F03516186BbF1a61476BC531323",
+        "name": "Domino's Pizza \u2022 Robinhood Token",
+        "symbol": "DPZ",
+        "decimals": 18
+      },
+      {
+        "address": "0x4CB1967BF60DEeb4BE4D3274dC319958EFF2f0AA",
+        "name": "Hasbro \u2022 Robinhood Token",
+        "symbol": "HAS",
+        "decimals": 18
+      },
+      {
+        "address": "0xd938E7a9DFC827151815F0caA2Da82dca01De137",
+        "name": "Coca-Cola \u2022 Robinhood Token",
+        "symbol": "KO",
+        "decimals": 18
+      },
+      {
+        "address": "0x22D8e3B004288DA6Da60195A17031eba47d537E7",
+        "name": "Monster \u2022 Robinhood Token",
+        "symbol": "MNST",
+        "decimals": 18
+      },
+      {
+        "address": "0x9B9C7ef9F0831DD4Af6dE6C525A04A792d577cC4",
+        "name": "PepsiCo \u2022 Robinhood Token",
+        "symbol": "PEP",
+        "decimals": 18
+      },
+      {
+        "address": "0x176CdE2a6ae48dC6aF7C3b6FFf52b3f15CDda6d2",
+        "name": "Starbucks \u2022 Robinhood Token",
+        "symbol": "SBUX",
+        "decimals": 18
+      },
+      {
+        "address": "0x8B8dAa9d27741528F567221eD724aBB963D9aB26",
+        "name": "Sony \u2022 Robinhood Token",
+        "symbol": "SONY",
+        "decimals": 18
+      },
+      {
+        "address": "0x94e1c8e6009F4E4717388c02Bed4C08f1Fce7407",
+        "name": "Spotify \u2022 Robinhood Token",
+        "symbol": "SPOT",
+        "decimals": 18
       }
     ]
   ],
